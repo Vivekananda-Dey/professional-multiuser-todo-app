@@ -1,43 +1,107 @@
-# Professional Multi-User ToDo App
+# 📝 Professional Multi-User ToDo App
 
-A modern, responsive multi-user task management application built with HTML, CSS, jQuery, and LocalStorage.
+A modern, elegant, and responsive multi-user task management application built using HTML, CSS, JavaScript (ES6), jQuery, and LocalStorage.
 
-## 📸 Preview
+🔗 **Live Demo:**  
+https://Vivekananda-Dey.github.io/professional-multiuser-todo-app/
 
-![App Preview](screenshots/app-preview.png)
+---
 
-## 🚀 Features
+## ✨ Features
 
-- Multi-user login (LocalStorage based)
-- Add / Edit / Delete tasks
-- Priority levels (High, Medium, Low)
-- Due date support
-- Drag & Drop task reordering
-- Task filtering (All / Pending / Completed)
-- Progress tracking with animated progress bar
-- Light / Dark mode toggle
-- Modern animated UI
+### 👤 Multi-User Support
+- Username-based login
+- Each user has separate stored tasks
+- Session handled via LocalStorage
+
+### 📋 Task Management
+- Add tasks with:
+  - Due date
+  - Priority (Low / Medium / High)
+- Edit tasks
+- Delete tasks
+- Mark as completed
+- Drag & Drop reordering
+
+### 📊 Smart Dashboard
+- Total tasks counter
+- Completed tasks counter
+- Pending tasks counter
+- Dynamic progress bar with percentage
+
+### 🎯 Filtering System
+- View All tasks
+- View Pending tasks
+- View Completed tasks
+
+### 🎨 Modern UI
+- Clean animated interface
+- Light / Dark theme toggle
+- Responsive design
+- Priority color indicators
+- Smooth animations
+
+---
 
 ## 🛠 Tech Stack
 
 - HTML5
-- CSS3 (Custom Properties, Animations)
+- CSS3 (Custom Properties + Animations)
 - JavaScript (ES6 Classes)
-- jQuery
+- jQuery 3.7
 - jQuery UI (Sortable)
-- LocalStorage
+- LocalStorage API
 
-## 📂 How to Run
+---
 
-1. Download the project
-2. Open `index.html` in your browser
-3. Enter username
-4. Start managing tasks
+## 📂 Project Structure
+professional-multiuser-todo-app/
+│
+├── index.html
+├── README.md
+└── screenshots/
+└── Todo.jpg
 
-## 📸 Screenshots
 
-(Add screenshots here)
+---
+
+## 🚀 How To Run Locally
+
+1. Clone the repository git clone https://github.com/Vivekananda-Dey/professional-multiuser-todo-app.git
+2. Open the folder
+3. Open `index.html` in your browser
+4. Enter a username
+5. Start managing tasks
+
+No backend required.
+
+---
+
+## 📸 Preview
+
+![App Preview](screenshots/Todo.jpg)
+
+---
+
+## 📈 Learning Highlights
+
+This project demonstrates:
+
+- Object-Oriented JavaScript
+- State management using LocalStorage
+- DOM manipulation with jQuery
+- Drag & Drop functionality
+- UI/UX design principles
+- Modular architecture
+- Clean code organization
+
+---
 
 ## 👨‍💻 Author
 
-Your Name
+**Vivekananda Dey**  
+Backend & Full-Stack Developer  
+
+---
+
+⭐ If you like this project, consider giving it a star!
