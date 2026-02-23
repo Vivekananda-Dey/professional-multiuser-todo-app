@@ -2,6 +2,10 @@
 
 A modern, responsive multi-user task management application built with HTML, CSS, jQuery, and LocalStorage.
 
+## 📸 Preview
+
+![App Preview](screenshots/app-preview.png)
+
 ## 🚀 Features
 
 - Multi-user login (LocalStorage based)
